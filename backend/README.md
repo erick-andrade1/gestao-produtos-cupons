@@ -1,4 +1,4 @@
-# Backend - Desafio Técnico ISI TICS
+# Backend — Gestão de Produtos e Cupons
 
 Este projeto é uma API desenvolvida com Node.js, Express e TypeScript, seguindo os princípios de Clean Code, Arquitetura Hexagonal e boas práticas de desenvolvimento. A API é aderente aos padrões RESTful.
 
