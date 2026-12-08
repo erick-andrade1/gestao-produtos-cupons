@@ -13,12 +13,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/erick-andrade1/desafio-tecnico-ISI-TICS.git"
+    "url": "git+https://github.com/erick-andrade1/gestao-produtos-cupons.git"
   },
   "author": "Erick Veríssimo",
   "license": "ISC",
-  "homepage": "https://github.com/erick-andrade1/desafio-tecnico-ISI-TICS#readme",
-  "description": "",
+  "homepage": "https://github.com/erick-andrade1/gestao-produtos-cupons#readme",
+  "description": "API REST para gestão de produtos e cupons de desconto",
   "devDependencies": {
     "@types/express": "^4.17.23",
     "prisma": "^6.10.1",
